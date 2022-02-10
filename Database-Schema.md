@@ -23,6 +23,8 @@
 |  createdAt | date | not null |
 |  updatedAt | date | not null |
 
+* userId references **user** table
+
 ## Bookings
 
 | column name | data type | details
@@ -32,6 +34,9 @@
 |  spotId | integer | not null, foreign key |
 |  createdAt | date | not null |
 |  updatedAt | date | not null |
+
+* userId references **users** table
+* spotId references **spots** table
 
 ## Reviews
 
@@ -43,3 +48,6 @@
 |  reviewContent | text | not null |
 |  createdAt | date | not null |
 |  updatedAt | date | not null |
+
+* userId references **users** table
+* spotId references **spots** table
