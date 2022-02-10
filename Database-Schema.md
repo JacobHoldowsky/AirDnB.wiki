@@ -23,7 +23,7 @@
 |  createdAt | date | not null |
 |  updatedAt | date | not null |
 
-* userId references **user** table
+* userId references **users** table
 
 ## Bookings
 
